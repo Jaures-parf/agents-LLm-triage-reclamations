@@ -1,0 +1,17 @@
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db
+~$*
+node_modules/
+
+# Données du cours : jamais publiées
+donnees/
+*index_dossiers*
+*codage_dossiers*
+*verification_manuelle*
+sorties/journaux/

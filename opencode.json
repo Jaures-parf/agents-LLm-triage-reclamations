@@ -1,0 +1,25 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+  "provider": {
+    "openrouter": {
+      "models": {
+        "nvidia/nemotron-3.5-super-vl:free": {},
+        "nvidia/nemotron-3-ultra-550b-a55b:free": {},
+        "nvidia/nemotron-3.5-lightning:free": {},
+        "baidu/ernie-5.5-flash-preview:free": {}
+      }
+    }
+  },
+  "permission": {
+    "external_directory": "deny",
+    "read": {
+      "*": "allow",
+      "../*": "deny",
+      "..\\*": "deny",
+      "*GTA6083_reference*": "deny",
+      "*index_dossiers*": "deny",
+      "*codage_dossiers*": "deny"
+    }
+  }
+}
